@@ -1,0 +1,6 @@
+[
+  {"file": "samples/sample1.md", "subject": "cybersecurity", "relevant": true},
+  {"file": "samples/sample2.md", "subject": "cybersecurity", "relevant": true},
+  {"file": "samples/sample3.md", "subject": "cybersecurity", "relevant": false},
+  {"file": "samples/sample4.md", "subject": "cybersecurity", "relevant": true}
+]
